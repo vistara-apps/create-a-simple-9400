@@ -1,0 +1,49 @@
+.button {
+  background: #3498db;
+  border: none;
+  border-radius: 10px;
+  color: white;
+  font-size: 1.5rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.button:hover {
+  background: #2980b9;
+  transform: translateY(-2px);
+  box-shadow: 0 7px 20px rgba(0, 0, 0, 0.3);
+}
+
+.button:active {
+  transform: translateY(0);
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.2);
+}
+
+.button.operator {
+  background: #e74c3c;
+}
+
+.button.operator:hover {
+  background: #c0392b;
+}
+
+.button.clear {
+  background: #f39c12;
+}
+
+.button.clear:hover {
+  background: #d68910;
+}
+
+.button.wide {
+  grid-column: span 2;
+}
+
+.button.tall {
+  grid-row: span 2;
+}
